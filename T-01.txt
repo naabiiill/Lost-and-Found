@@ -1,0 +1,10 @@
+Serial: T-01
+
+User Story:
+
+As a Student, I want to log in so that I can securely access my student account.
+
+Acceptance Criteria:
+
+1. Student ID and email must be valid.
+2. Valid credentials allow login.
