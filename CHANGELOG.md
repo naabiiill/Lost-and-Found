@@ -15,3 +15,9 @@
 - Added security personnel login feature documentation.
 - Recorded username and password authentication requirements.
 - Documented invalid credential error handling.
+
+## Security Personnel - T-02: Record Item Handovers
+
+- Added item handover feature documentation.
+- Documented handover date and item details.
+- Documented receiver information after confirmation.

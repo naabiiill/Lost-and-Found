@@ -1,0 +1,15 @@
+Card Serial Number: T-02
+
+Feature Title: Record Item Handovers
+
+User Story:
+
+As a Security Personnel member,
+I want to record the handover of an item to its owner,
+So that I can ensure belongings are returned to their rightful owners.
+
+Acceptance Criteria:
+
+- The system saves the handover date.
+- The system saves item details.
+- The system saves receiver information after confirmation.
