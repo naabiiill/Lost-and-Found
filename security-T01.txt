@@ -1,0 +1,14 @@
+Card Serial Number: T-01
+
+Feature Title: Login to the System
+
+User Story:
+
+As a Security Personnel member,
+I want to log in to the system using my username and password,
+So that I can securely access the system and perform my duties.
+
+Acceptance Criteria:
+
+1. Valid username and password allow Security Personnel to access the dashboard.
+2. Invalid credentials display an error message.

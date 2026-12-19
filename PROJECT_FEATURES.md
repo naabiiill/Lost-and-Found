@@ -20,3 +20,8 @@ Admin can review and approve or reject submitted reports.
 
 \- Allows admins to approve or reject each report with a reason.
 
+## Security Personnel - T-01: Login to the System
+
+- Allows Security Personnel to log in using a username and password.
+- Provides dashboard access with valid credentials.
+- Displays an error message for invalid credentials.
