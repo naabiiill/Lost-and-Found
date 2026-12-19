@@ -29,3 +29,9 @@
 - Documented signature or confirmation code requirements.
 - Documented active item ticket closure after handover.
 
+## Administrative Staff - T-02: Generate Reports
+
+- Added Generate Reports feature documentation.
+- Documented operational summary tables.
+- Documented statistical charts.
+- Documented recovered and unclaimed item reports.
