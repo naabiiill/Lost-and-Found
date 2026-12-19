@@ -21,3 +21,11 @@
 - Added item handover feature documentation.
 - Documented handover date and item details.
 - Documented receiver information after confirmation.
+
+## Administrative Staff - T-01: Record Handovers
+
+- Added Record Handovers feature documentation.
+- Documented receiver name and ID requirements.
+- Documented signature or confirmation code requirements.
+- Documented active item ticket closure after handover.
+
