@@ -9,3 +9,9 @@
 
 - Added student password reset user story documentation.
 - Documented password reset acceptance criteria.
+
+## Security Personnel - T-01: Login to the System
+
+- Added security personnel login feature documentation.
+- Recorded username and password authentication requirements.
+- Documented invalid credential error handling.
