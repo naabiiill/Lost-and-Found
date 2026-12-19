@@ -1,0 +1,13 @@
+Serial: T-02
+
+User Story:
+
+As a System Administrator, I want to manage user accounts so that I can control who can access the Lost and Found Management System.
+
+Acceptance Criteria:
+
+1. The administrator can view all registered user accounts.
+2. The administrator can edit user account information.
+3. The administrator can activate user accounts.
+4. The administrator can deactivate user accounts.
+5. Only authorized administrators can manage user accounts.
