@@ -25,3 +25,10 @@ Admin can review and approve or reject submitted reports.
 - Allows Security Personnel to log in using a username and password.
 - Provides dashboard access with valid credentials.
 - Displays an error message for invalid credentials.
+
+## Security Personnel - T-02: Record Item Handovers
+
+- Records the handover of an item to its rightful owner.
+- Saves the handover date.
+- Saves item details.
+- Saves receiver information after confirmation.
