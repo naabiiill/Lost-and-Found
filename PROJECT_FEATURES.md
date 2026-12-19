@@ -40,3 +40,9 @@ Admin can review and approve or reject submitted reports.
 - Records a signature or confirmation code.
 - Closes the active item ticket after handover.
 
+## Administrative Staff - T-02: Generate Reports
+
+- Generates operational summary tables.
+- Generates statistical charts.
+- Displays recovered items in reports.
+- Displays unclaimed items in reports.
