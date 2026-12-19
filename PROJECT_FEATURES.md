@@ -2,10 +2,21 @@
 
 ## T-01: Student Login
 
-- Allows students to log in to their accounts.
-- Provides secure access using valid credentials.
+* Allows students to log in to their accounts.
+* Provides secure access using valid credentials.
 
 ## T-02: Student Password Reset
 
-- Allows students to reset their account password.
-- Requires verification before creating a new password.
+* Allows students to reset their account password.
+* Requires verification before creating a new password.
+
+\# T02 - Pending Posts Approval (Admin)
+
+Admin can review and approve or reject submitted reports.
+
+\## T-02: Admin Pending Posts Approval
+
+\- Allows admins to view all submitted reports.
+
+\- Allows admins to approve or reject each report with a reason.
+
