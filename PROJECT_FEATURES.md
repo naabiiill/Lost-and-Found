@@ -32,3 +32,11 @@ Admin can review and approve or reject submitted reports.
 - Saves the handover date.
 - Saves item details.
 - Saves receiver information after confirmation.
+
+## Administrative Staff - T-01: Record Handovers
+
+- Captures the receiver's name.
+- Captures the receiver's ID.
+- Records a signature or confirmation code.
+- Closes the active item ticket after handover.
+
