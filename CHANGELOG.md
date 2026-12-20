@@ -10,6 +10,16 @@
 - Added student password reset user story documentation.
 - Documented password reset acceptance criteria.
 
+## T-01 - Admin Login
+
+- Added system administrator login user story documentation.
+- Documented administrator login acceptance criteria.
+
+## T-02 - Manage User Accounts
+
+- Added user account management user story documentation.
+- Documented account viewing, editing, activation and deactivation criteria.
+
 ## Security Personnel - T-01: Login to the System
 
 - Added security personnel login feature documentation.
