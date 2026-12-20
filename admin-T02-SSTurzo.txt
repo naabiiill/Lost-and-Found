@@ -1,0 +1,14 @@
+Card: T-02
+Feature: Generate Reports
+Role: Administrative Staff
+
+User Story:
+As an Administrative Staff member,
+I want to generate reports,
+So that I can analyze campus recovery performance and track department metrics.
+
+Acceptance Criteria:
+1. The system generates operational summary tables.
+2. The system generates statistical charts.
+3. Reports show recovered items.
+4. Reports show unclaimed items.

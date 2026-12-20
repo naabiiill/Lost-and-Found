@@ -1,0 +1,14 @@
+Card: T-01
+Feature: Record Handovers
+Role: Administrative Staff
+
+User Story:
+As an Administrative Staff member,
+I want to record handovers,
+So that the system officially closes the recovery workflow with verifiable logs.
+
+Acceptance Criteria:
+1. Handover form captures receiver name.
+2. Handover form captures receiver ID.
+3. Handover form captures signature/confirmation code.
+4. The active item ticket closes after handover.
