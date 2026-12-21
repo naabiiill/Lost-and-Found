@@ -1,0 +1,13 @@
+Serial: T-01
+
+User Story:
+
+As a System Administrator, I want to log in to the admin account so that I can securely access the administrative dashboard and manage the Lost and Found system.
+
+Acceptance Criteria:
+
+1. The administrator must enter valid login credentials.
+2. Valid administrator credentials allow successful login.
+3. Invalid credentials display an appropriate error message.
+4. Only authorized administrators can access the administrative dashboard.
+5. After successful login, the administrator is redirected to the admin dashboard.

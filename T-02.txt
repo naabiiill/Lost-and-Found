@@ -1,0 +1,9 @@
+Serial: T-02
+
+As a: Student
+I want to: Reset my password
+So that: I can regain access to my account.
+
+Acceptance Criteria:
+1. The student must complete the required verification.
+2. The student can create a new password after verification.
